@@ -1,0 +1,1 @@
+适用于[mjbcore](https://github.com/kamcdev/Jsoft_markbot_mjbcore)的漂流瓶模块
